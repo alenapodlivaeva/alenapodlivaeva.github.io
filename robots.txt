@@ -1,0 +1,5 @@
+# Сайт открыт для всех поисковых и ИИ-роботов
+User-agent: *
+Allow: /
+
+Sitemap: https://alenapodlivaeva.github.io/sitemap.xml
